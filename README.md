@@ -49,7 +49,6 @@ cd CalenderApp
 ```bash
 npm install
 ```
-
 3. (Optional) Set up Supabase for cloud sync:
    - Create a project at [Supabase](https://app.supabase.com)
    - Create a `tasks` table with the following schema:
