@@ -186,19 +186,4 @@ npm run test:coverage
 - [ ] Task templates
 - [ ] Notifications for reminders
 
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## License
-
-This project is open source and available under the MIT License.
-
-## Author
-
-**vishwa-10147**
-
----
-
-Made with ❤️ using React and Vite
 
